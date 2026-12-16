@@ -1,0 +1,42 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261216044200
+Username: DESKTOP-7OCB0C5\HP
+RunAs User: DESKTOP-7OCB0C5\HP
+Configuration Name: 
+Machine: DESKTOP-7OCB0C5 (Microsoft Windows NT 10.0.22000.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\HP\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 8072
+PSVersion: 5.1.22000.2538
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22000.2538
+BuildVersion: 10.0.22000.2538
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is evidence\regression-console.txt
+]633;D;0]633;A]633;P;Cwd=D:\x5cCOURSES\x5csoftware testing\x5cexchange-rate-alert-tracker;38a51440-f2ae-49d4-b986-3165e4d41d80PS D:\COURSES\software testing\exchange-rate-alert-tracker> ]633;B
+PS>powershell -ExecutionPolicy Bypass -File scripts\run-regression.ps1
+powershell : The term 'powershell' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ powershell -ExecutionPolicy Bypass -File scripts\run-regression.ps1
++ ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (powershell:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+powershell : The term 'powershell' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was
+included, verify that the path is correct and try again.
+At line:1 char:1
++ powershell -ExecutionPolicy Bypass -File scripts\run-regression.ps1
++ ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (powershell:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+]633;D;1]633;A]633;P;Cwd=D:\x5cCOURSES\x5csoftware testing\x5cexchange-rate-alert-tracker;38a51440-f2ae-49d4-b986-3165e4d41d80PS D:\COURSES\software testing\exchange-rate-alert-tracker> ]633;B
+PS>Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261216044208
+**********************

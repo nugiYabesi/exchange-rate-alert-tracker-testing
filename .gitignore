@@ -1,0 +1,20 @@
+# Local overrides (may contain secrets)
+/application.properties
+
+# Build output
+target/
+frontend/dist/
+frontend/node_modules/
+node_modules/
+.m2-repository/
+
+# Local env files
+.env
+.env.*
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
